@@ -23,6 +23,13 @@ Sátira de administración de ciudad en Puerto Carreño (Vichada). Responder en 
 - Rumbos libres: turismo, comercio, marañón, aerolínea contra Ratena. Existe la vacuna.
 - Personajes, empresas y partidos inventados. Ningún político real reconocible.
 
+## Cómo se ve y se juega (decidido con el dueño)
+- **Vista desde arriba, como Tropico.** Al acercarse se ve a la gente con sus rutinas.
+- **Puntos de interés:** solo en lugares escogidos se puede bajar a caminar y ver la vida del pueblo. Ejemplos del dueño: la playa, el Cerro de la Bandera y ver aterrizar el avión. No se camina por todo el mapa. Van después de que funcione la vista desde arriba.
+- Referencias: Tropico (administrar y burlarse), Papers, Please y Reigns (decisiones que aprietan), Los Sims y Red Dead (rutinas).
+- Lo que lo hace distinto: el jugador firma arriba y ve abajo a quién le dañó la vida, con nombre propio.
+- Los chistes deben dar risa sin conocer el Vichada.
+
 ## Orden de trabajo
 1. **Dirección de arte antes que código:** fotos reales de Carreño, paleta, materiales y tres imágenes de prueba para que el dueño escoja.
 2. **Una sola esquina terminada:** el muelle, una calle con huecos, unas casas y el Cerro de la Bandera, con atardecer y lluvia. No seguir hasta que el dueño la apruebe.
