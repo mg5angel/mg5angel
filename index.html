@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El Doctor de Carreño</title>
+<meta name="claude:search" content="Juego satírico de administración de ciudad ambientado en Puerto Carreño, a orillas del Orinoco. El jugador es El Doctor, el político que manda sin lanzarse: reparte contratos, pone alcaldes y decide en dilemas donde robar es un toque y hacer lo correcto exige sostener el botón. Mapa ilustrado del pueblo, obras, aerolínea propia y radio. Parecido a Tropico y Reigns.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400;0,600;0,700;1,600&family=Passion+One:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<canvas id="pueblo" aria-hidden="true"></canvas>
+<canvas id="vivo" role="img" aria-label="Mapa de Puerto Carreño. Toque un barrio para verlo."></canvas>
+<header id="hud" hidden></header>
+<div id="zoom" hidden><button data-a="zoom" data-v="1.3" aria-label="Acercar">+</button><button data-a="zoom" data-v=".77" aria-label="Alejar">−</button></div>
+<p id="radio" role="status" hidden></p>
+<nav id="menu" hidden></nav>
+<aside id="hoja" hidden aria-live="off"></aside>
+<div id="velo" hidden><section id="carta" role="dialog" aria-modal="true" aria-label="Decisión"></section></div>
+<noscript>Este juego necesita JavaScript.</noscript>
+<script src="datos/carreno.js"></script>
+<script src="js/cartas.js"></script>
+<script src="js/sagas.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/rumbos.js"></script>
+<script src="js/caras.js"></script>
+<script src="js/mapa.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
