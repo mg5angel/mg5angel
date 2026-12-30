@@ -7,6 +7,7 @@ Sátira de administración de ciudad en Puerto Carreño (Vichada). Responder en 
 - **El dueño del proyecto rechazó el aspecto visual**: se ve como "un juego hecho por IA". No reutilizar ese estilo, ni los retratos, ni la interfaz.
 - El paso siguiente es rehacerlo en un motor de juegos. Propuesta: Unity 6 + Blender. Le pareció bien; **falta revisar su computador antes de instalar**. La investigación y los pasos están en `HERRAMIENTAS.md`.
 - El dueño dirige; Claude programa y modela todo. No empezar a modelar ni a programar hasta que él lo diga.
+- Personajes, lugares y rutinas conversados: `PERSONAJES.md`.
 
 ## Qué se conserva
 - `js/cartas.js`, `js/sagas.js`, `js/rumbos.js`: personajes, decisiones, consecuencias y finales.
